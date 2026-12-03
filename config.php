@@ -18,11 +18,11 @@ return [
 
     // ---------------- Database (MySQL / MariaDB) ----------------
     'db' => [
-        'host'    => '127.0.0.1',
+        'host'    => '10.169.0.9',
         'port'    => 3306,
-        'name'    => 'access_page',     // create this DB in phpMyAdmin
-        'user'    => 'root',            // XAMPP default
-        'pass'    => '',                // XAMPP default is empty
+        'name'    => 'ionique_1_auth',
+        'user'    => 'ionique_1_auth',
+        'pass'    => '@@1Itraa0107',
         'charset' => 'utf8mb4',
     ],
 
@@ -35,8 +35,8 @@ return [
         'host'       => 'smtp.gmail.com', // e.g. smtp.gmail.com, smtp.hostinger.com, mail.yourdomain.com
         'port'       => 587,              // 587 for TLS, 465 for SSL
         'encryption' => 'tls',            // 'tls' or 'ssl'
-        'username'   => 'you@example.com',
-        'password'   => 'your-smtp-or-app-password',
+        'username'   => 'amitpandey0107@gmail.com',
+        'password'   => 'vhrvnfxggkipvvzh',
         'from_email' => 'no-reply@example.com',
         'from_name'  => 'Ionique Access',
         'debug'      => 0,                // 0 = off, 2 = verbose SMTP output (troubleshooting only)
