@@ -19,8 +19,8 @@ return [
     'app' => [
         'name'     => 'Ionique Access',
         // Full URL to this folder, no trailing slash (used in e-mails)
-        'url'      => $env('APP_URL', 'http://localhost/access-page'),
-        'env'      => $env('APP_ENV', 'local'),          // 'local' or 'production'
+        'url'      => $env('APP_URL', 'https://ioniqueauth.vercel.app'),
+        'env'      => $env('APP_ENV', 'production'),          // 'local' or 'production'
         'timezone' => 'Asia/Kolkata',
     ],
 
