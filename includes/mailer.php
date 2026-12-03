@@ -19,7 +19,10 @@ function send_mail(string $toEmail, string $toName, string $subject, string $htm
             $text,
             str_repeat('-', 60)
         );
-        return (bool) file_put_contents(BASE_PATH . '/storage/mail.log', $entry, FILE_APPEND | LOCK_EX);
+        // On read-only hosts (e.g. Vercel) fall back to the temp dir and the error log.
+        $logFile = is_writable(BASE_PATH . '/storage') ? BASE_PATH . '/storage/mail.log' : sys_get_temp_dir() . '/mail.log';
+        error_log('[mail.log_only] ' . $entry);
+        return (bool) @file_put_contents($logFile, $entry, FILE_APPEND | LOCK_EX);
     }
 
     if (!class_exists(PHPMailer::class)) {
