@@ -26,7 +26,7 @@ return [
 
     // ---------------- Database (MySQL / MariaDB) ----------------
     'db' => [
-        'host'    => $env('DB_HOST', '10.169.0.9'),
+        'host'    => $env('DB_HOST', '10.169.0.8'),
         'port'    => (int) $env('DB_PORT', 3306),
         'name'    => $env('DB_NAME', 'ionique_1_auth'),
         'user'    => $env('DB_USER', 'ionique_1_auth'),
